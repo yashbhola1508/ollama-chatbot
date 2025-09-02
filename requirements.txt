@@ -1,0 +1,6 @@
+langchain
+flask
+chromadb
+sentence-transformers
+python-dotenv
+ollama
